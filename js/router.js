@@ -51,7 +51,7 @@ class Router {
             },
             '/thrustline': {
                 title: 'Thrustline | Race a Jet Thruster Powered by Your Workout, on Meta Quest',
-                description: 'Thrustline turns your elliptical, exercise bike, rower, or stair climber into a jet thruster race on Meta Quest. Your effort is the throttle. Race your ghosts and six rivals across eight courses. Coming December 2026.'
+                description: 'Thrustline turns your elliptical, exercise bike, rower, or stair climber into a jet thruster race on Meta Quest. Your effort is the throttle. Race your ghosts and six rivals across eight courses. Out now on the Meta Horizon Store.'
             },
             '/thrustline/press': {
                 title: 'Thrustline Press Kit | ES Designs',
