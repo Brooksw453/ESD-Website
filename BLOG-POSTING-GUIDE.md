@@ -110,6 +110,7 @@ description: 150–160 chars, keyword near the front
 date: YYYY-MM-DD
 updated: YYYY-MM-DD            # optional
 author: Brooks Winchell        # optional (default)
+author_note: One line under the name   # optional; build notes use the studio line, others get the higher-ed line
 cta: false                     # optional; set false for Learning Curve
 draft: true                    # optional; true = written but not published
 excerpt: One-line teaser for the blog index   # optional

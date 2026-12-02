@@ -205,6 +205,12 @@ def render_post(meta, body, source):
     if not DATE_RE.match(updated):
         fail("%s: updated %r must be YYYY-MM-DD" % (source, updated))
     author = meta.get("author", "").strip() or DEFAULT_AUTHOR
+    # One line under the author's name. Posts on higher education keep the
+    # default; build notes set `author_note:` in their front matter.
+    author_note = meta.get("author_note", "").strip() or (
+        "21 years inside higher education, including a long run at "
+        "Quinsigamond Community College."
+    )
     og_image = meta.get("ogImage", "").strip() or DEFAULT_OG_IMAGE
     if len(desc) > 160:
         print("WARN: %s: description is %d chars (>160)" % (source, len(desc)))
@@ -228,8 +234,7 @@ def render_post(meta, body, source):
                 "author": {
                     "@type": "Person",
                     "name": author,
-                    "description": "21 years inside higher education, "
-                    "including a long run at Quinsigamond Community College.",
+                    "description": author_note,
                     "sameAs": "https://www.linkedin.com/in/brooks-winchell-42900185/",
                 },
                 "publisher": org_node(),
@@ -257,10 +262,7 @@ def render_post(meta, body, source):
             updated,
             human_date(updated),
         )
-    byline += (
-        "<br><span>21 years inside higher education, including a long run "
-        "at Quinsigamond Community College.</span>"
-    )
+    byline += "<br><span>%s</span>" % attr(author_note)
 
     show_cta = str(meta.get("cta", "true")).strip().lower() != "false"
 

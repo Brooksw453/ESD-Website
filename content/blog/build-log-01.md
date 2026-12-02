@@ -4,6 +4,7 @@ slug: build-log-01
 description: "Thrustline launched on Meta Quest on December 1. What shipped in version 1.0, two choices behind it, what people asked on day one, and what comes next."
 date: 2026-12-02
 author: Brooks Winchell
+author_note: Solo developer of Thrustline. Before VR, 21 years in higher education.
 cta: false
 draft: false
 excerpt: Thrustline went live on the Meta Horizon Store on December 1. What shipped in 1.0, why there is no account, the machine that was hardest to read, and the questions from day one.
