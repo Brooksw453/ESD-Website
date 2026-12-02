@@ -9,6 +9,15 @@ window.ESD_BLOG_ROUTES = [
     "description": "Notes from the ES Designs studio on building Thrustline for Meta Quest, plus earlier writing on accessibility and AI in higher education."
   },
   {
+    "path": "/blog/build-log-01",
+    "fragment": "pages/blog/build-log-01.html",
+    "title": "Build Log #1: Thrustline is out, and what shipped with it | ES Designs Build Log",
+    "description": "Thrustline launched on Meta Quest on December 1. What shipped in version 1.0, two choices behind it, what people asked on day one, and what comes next.",
+    "type": "article",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  {
     "path": "/blog/the-learning-curve-03",
     "fragment": "pages/blog/the-learning-curve-03.html",
     "title": "The Learning Curve #3: Five questions a vendor should answer in writing | ES Designs Build Log",

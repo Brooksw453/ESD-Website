@@ -162,8 +162,8 @@ def newsletter_html():
         return (
             '        <section class="blog-newsletter" aria-labelledby="nl-t" data-animate="fade-up">\n'
             '            <h2 id="nl-t">Get the build log by email</h2>\n'
-            '            <p>One email when Thrustline launches on Meta Quest, plus occasional build notes from the studio. Unsubscribe anytime.</p>\n'
-            '            <a class="blog-btn" href="/thrustline/">Join the launch list &rarr;</a>\n'
+            '            <p>Occasional build notes from the studio, starting with the new race courses. Unsubscribe anytime.</p>\n'
+            '            <a class="blog-btn" href="/thrustline/">Sign up on the Thrustline page &rarr;</a>\n'
             "        </section>"
         )
     if NEWSLETTER_PROVIDER == "none":

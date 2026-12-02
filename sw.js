@@ -4,7 +4,7 @@
    network-first for pages
    ============================================ */
 
-const CACHE_NAME = 'es-designs-v49';
+const CACHE_NAME = 'es-designs-v50';
 const CORE_ASSETS = [
     '/',
     '/index.html',
