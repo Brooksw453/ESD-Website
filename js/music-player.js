@@ -22,7 +22,6 @@ class MusicPlayer {
             { title: 'You Might',                  src: '/assets/audio/You Might.mp3', game: true },
             { title: 'Glow on the Floor',          src: '/assets/audio/Glow on the Floor.mp3', game: true },
             { title: 'Starshine',                  src: '/assets/audio/Starshine.mp3', game: true },
-            { title: 'Touch the Button',           src: '/assets/audio/Touch the Button.mp3', game: true },
             { title: 'Journey Through It',         src: '/assets/audio/Journey Through It.mp3', game: true },
             { title: 'Move Your Feet',             src: '/assets/audio/Move Your Feet.mp3', game: true },
             { title: 'Push Through It',            src: '/assets/audio/Push Through It.mp3', game: true },
