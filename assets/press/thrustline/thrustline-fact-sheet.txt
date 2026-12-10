@@ -3,6 +3,7 @@ Press kit: https://esdesigns.org/thrustline/press/
 
 Developer and publisher: ES Designs (Brooks Winchell, solo developer), Massachusetts, USA
 Release date:            December 1, 2026
+Latest version:          1.1, the free December update: the North Pole, Sky Islands and a fifth cup
 Platforms:               Meta Quest 3, Quest 3S, Quest 2 and Quest Pro, on the Meta Horizon Store
 Price:                   $19.99 (US), one-time purchase. No subscription and no in-app purchases.
 Account:                 None. Nothing to sign up for or type in the headset; progress saves on the headset.
@@ -21,16 +22,16 @@ Press contact:           bwinchell@esdesigns.org
 
 SHORT DESCRIPTION
 
-Thrustline is a racing game for Meta Quest that you play on your own cardio machine. Your headset reads the rhythm of your workout, so the harder you pedal, stride or row, the faster and higher your jet thruster flies. Eight courses, six rivals and four cups. Out December 1, 2026, for $19.99, paid once, with no subscription and no account.
+Thrustline is a racing game for Meta Quest that you play on your own cardio machine. Your headset reads the rhythm of your workout, so the harder you pedal, stride or row, the faster and higher your jet thruster flies. Ten courses, six rivals and five cups. Out December 1, 2026, for $19.99, paid once, with no subscription and no account. The free 1.1 update in December added a Christmas course at the North Pole and Sky Islands.
 
 
 LONGER DESCRIPTION
 
-Thrustline turns the cardio you already do into a race. Put on a Meta Quest headset, get on your elliptical, exercise bike, rowing machine or stair climber, or march in place, and go at your normal pace for 15 seconds. That pace becomes your 100%. In a race, working above it makes your jet thruster faster and lets it climb when you glide; easing off brings you down. Laser walls have gaps you line up with by pushing or easing off. You steer by looking, so your hands stay on the machine.
+Thrustline turns the cardio you already do into a race. Put on a Meta Quest headset, get on your elliptical, exercise bike, rowing machine or stair climber, or march in place, and go at your normal pace for 15 seconds. That pace becomes your 100%. In a race, working above it makes your jet thruster faster and lets it climb when you glide; easing off brings you down. Laser walls have gaps you line up with by pushing or easing off. You steer by looking, at one of three levels set for each machine, so your hands stay on the machine.
 
 There is no sensor to pair. The game reads the motion of the headset itself, and the exercise bike has its own reader that finds your pedal rate in small head movements.
 
-Eight courses, six rivals who ride recorded lines at a fixed pace, four cups where three rivals race you at once, a weekly challenge, 50 rider levels, and six thrusters and 42 paints bought with coins you earn in races.
+Ten courses, six rivals who ride recorded lines at a fixed pace, five cups where three rivals race you at once, a weekly challenge, 50 rider levels, and a hangar of eleven thrusters and 74 paints. Coins you earn in races buy most of them; five thrusters are earned instead, each by a deed.
 
 It is a one-time purchase: no subscription and no real-money purchases in the game. There is no account to set up and nothing to type in the headset, because progress saves on the headset itself.
 
@@ -39,14 +40,15 @@ FEATURES
 
 - Your effort is the throttle. A 15-second calibration sets your own pace as 100%, so a slow rider and a fast rider both get a fair race.
 - Works with an elliptical, exercise bike, rowing machine or stair climber, or marching in place with no machine at all.
-- Eight courses: City Circuit, Town Hills, Tropic Isles, Night City, Lunar Run, Frozen Peaks, Alpine Ridge and Lava Canyon. Finish one to open the next.
+- Ten courses: City Circuit, Town Hills, Tropic Isles, Night City, Lunar Run, Frozen Peaks, Alpine Ridge, Lava Canyon and Sky Islands, where finishing one opens the next, and the North Pole, a Christmas course open to everyone, where you ride a sleigh behind reindeer and deliver presents.
 - Six rivals, Pip to Vega, each at a fixed pace with no rubber-banding, plus the ghosts of your own best runs.
-- Four cups in three classes, where three rivals race you at once for points and a trophy.
+- Five cups in three classes, where three rivals race you at once for points and a trophy.
 - A weekly challenge, XP and 50 rider levels.
-- A hangar of six thrusters and 42 paints, bought with coins you earn. Each handles differently; none is simply faster.
+- A hangar of eleven thrusters and 74 paints. Coins you earn buy most of them; five thrusters are earned by a deed. Each handles differently; none is simply faster.
+- Steering by looking at Low, Medium or High, set for each machine, and a course map on the dash.
 - Stats for time, distance, estimated calories, records, trophies and weekly minutes.
 - Menus work with hand tracking or Touch controllers, and the race needs no hands.
-- 24 race songs; pick the ones you want in Settings.
+- 23 race songs and 5 holiday songs; pick the ones you want in Settings.
 - Pay once. No subscription, no in-app purchases, and no account to set up.
 
 
